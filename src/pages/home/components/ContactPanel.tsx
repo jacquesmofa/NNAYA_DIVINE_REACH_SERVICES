@@ -57,8 +57,8 @@ export default function ContactPanel() {
 
   return (
     <section className="panel" data-side="full" id="contact">
-      <img className="panel-bg" data-parallax="0.32" alt="Quiet warm landscape of red earth at dusk"
-        src="https://readdy.ai/api/search-image?query=Wide%20quiet%20landscape%20of%20red%20earth%20field%20at%20dusk%20with%20distant%20palm%20silhouettes%2C%20no%20single%20subject%2C%20soft%20haze%2C%20deep%20terracotta%20and%20warm%20brown%20tones%2C%20calm%20even%20texture%20across%20the%20frame%2C%20cinematic%20minimal&width=2400&height=1350&seq=ndrs-contact-01&orientation=landscape" />
+      <img className="panel-bg" data-parallax="0.32" alt="A quiet golden field at sunset under a wide sky"
+        src="https://images.pexels.com/photos/32224247/pexels-photo-32224247.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2400&h=1350" />
       <div className="panel-veil" />
       <div className="panel-copy w-full !max-w-[1100px] flex lg:!flex-row gap-10 lg:items-start" data-parallax="-0.08">
         <div className="flex flex-col gap-4 lg:w-[42%]">

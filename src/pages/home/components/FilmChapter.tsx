@@ -1,5 +1,6 @@
-const VIDEO = 'https://storage.helloreaddy.io/project_files/72257bf7-aff4-4ed6-aac2-e42d65c5ad1a/40068193-0b40-4a75-885a-d8ddea578902_scrub.mp4';
-const COVER = 'https://static.readdy.ai/image/2e117e8c7ffa34e61699363cecaf86d3/91ea2b91c29d5289fdac14ce3a7b029a.jpeg';
+// No film yet: the opening shows a still photo (an empty address keeps the video off). Add an .mp4 address here when NDRS has its own footage.
+const VIDEO = '';
+const COVER = 'https://images.pexels.com/photos/6190863/pexels-photo-6190863.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1920&h=1080';
 
 const html = (s: string) => ({ __html: s });
 
@@ -8,7 +9,7 @@ export default function FilmChapter() {
     <section className="chapter" data-video={VIDEO} data-label="NDRS film" style={{ ['--beat-count' as string]: 5 }}>
       <div className="stage">
         <img className="plate" src={COVER} width={1920} height={1080} fetchPriority="high" decoding="async"
-          alt="A line of young women in beaded coral headdresses and printed wrappers dance across a red-earth field as a community crowd watches." />
+          alt="A family in African print clothing celebrating their heritage together at home" />
         <div className="veil" aria-hidden="true" />
         <div className="beat" data-from="0" data-to=".2857" data-pos="bottom" data-depth="soft" data-tone="light" data-motion="track" id="overview">
           <p className="stamp">01 · Nnaya Divine Reach Services · Brampton</p>
@@ -38,10 +39,10 @@ export default function FilmChapter() {
           <p className="stamp">04 · Programs &amp; community</p>
           <h2 data-split="lines" dangerouslySetInnerHTML={html('We meet people<br>where they <em class="accent">are.</em>')} />
           <ul className="points">
-            <li>Food drive and hot lunches</li>
-            <li>Youth mental wellness and summer camp</li>
-            <li>Skills, employment readiness, first aid and CPR</li>
-            <li>Senior engagement and newcomer support</li>
+            <li>Nri Community Table: food drive and hot lunches</li>
+            <li>Ndu Youth Rising and Obi Wellness</li>
+            <li>Aka Skills Lab: skills, employment, first aid and CPR</li>
+            <li>Senior Breeze, Nne Circle and Nnabata Welcome</li>
           </ul>
         </div>
         <div className="beat" data-from=".7857" data-to="1" data-pos="left" data-depth="soft" data-tone="light" data-motion="rise" id="support">

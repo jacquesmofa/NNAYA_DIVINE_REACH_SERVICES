@@ -13,3 +13,7 @@
 - [x] Web3Forms key for nnayadivinereachservices@gmail.com added 12 Nov 2026 (`WEB3FORMS_KEY` in `src/lib/contact.ts`): the contact form sends straight to that inbox.
 - [ ] Office hours, social media links, registered charity number and tax-receipt details: removed from view until confirmed (they showed as "[to be added]").
 - [ ] Online donation link: the Donate button opens an email to NDRS until a donation page exists.
+
+## Programs and photos (3 Dec 2026)
+- Programs named in NDRS's own style (Igbo words: nri = food, ndu = life, nne = mother, obi = heart, aka = hand, nnabata = welcome; please have an Igbo speaker confirm): Nri Community Table, Ndu Youth Rising, Nne Circle, Senior Breeze (kept), Obi Wellness, Nnabata Welcome, Aka Skills Lab, Igbo Roots & Generations (kept).
+- African-setting pictures replaced with free Pexels photos in North American settings: the opening film (an AI clip of dancers on a red-earth field) is now a still photo of a family in African print at home; the Igbo Roots photo (elders on a street lined with palm trees) is now a father and daughter drumming at home; the contact panel's red-earth landscape is now an Ontario field at sunset. Add NDRS's own footage in `FilmChapter.tsx` (VIDEO) when available.

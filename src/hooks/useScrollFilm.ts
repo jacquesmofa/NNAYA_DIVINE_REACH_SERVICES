@@ -76,7 +76,7 @@ export default function useScrollFilm() {
     }
 
     async function attach(c?: Chapter) {
-      if (!c || c.video) return;
+      if (!c || c.video || !c.src) return;
       await afterLCP;
       if (c.video || !c.el.isConnected) return;
       const v = document.createElement('video');
