@@ -8,7 +8,7 @@ export const CONTACT = {
     { label: '(647) 657-8716', href: 'tel:+16476578716', note: '' },
   ],
   address: {
-    street: '101 West Drive, Unit 7',
+    street: '101 West Drive, Unit 3',
     city: 'Brampton',
     region: 'ON',
     postalCode: 'L6T 2J6',
