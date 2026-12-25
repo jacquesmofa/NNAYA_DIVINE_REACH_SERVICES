@@ -312,3 +312,5 @@ h1 .accent, h2 .accent, .manifesto .accent { font-family: var(--font-accent); fo
   color-mix(in srgb, var(--bg) 94%, transparent) 0%, color-mix(in srgb, var(--bg) 84%, transparent) 48%, color-mix(in srgb, var(--bg) 40%, transparent) 100%); }
 .panel:has(.panel-copy--list) .panel-veil { background: color-mix(in srgb, var(--bg) 82%, transparent); }
 @media (max-width: 780px) { .panel .panel-veil { background: color-mix(in srgb, var(--bg) 84%, transparent) !important; } }
+/* Over the opening photo the bar is transparent: a soft dark fade keeps the logo and menu button readable */
+.nav:not(.is-solid) { background: linear-gradient(to bottom, color-mix(in srgb, var(--bg) 78%, transparent) 0%, color-mix(in srgb, var(--bg) 35%, transparent) 70%, transparent 100%); }
