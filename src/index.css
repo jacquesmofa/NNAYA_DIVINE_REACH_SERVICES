@@ -304,3 +304,11 @@ h1 .accent, h2 .accent, .manifesto .accent { font-family: var(--font-accent); fo
 /* Real photos behind the opening: headlines above the shading, with a soft glow over bright spots */
 .stage .beat { z-index: 2; }
 .stage .beat h1, .stage .beat h2, .stage .beat .sub { text-shadow: 0 1px 2px color-mix(in srgb, var(--bg) 70%, transparent), 0 2px 22px color-mix(in srgb, var(--bg) 75%, transparent); }
+
+/* Real and stock photos fill the whole frame, so text-heavy panels need a deeper shade on the text side */
+.panel[data-side="left"] .panel-veil { background: linear-gradient(to right,
+  color-mix(in srgb, var(--bg) 94%, transparent) 0%, color-mix(in srgb, var(--bg) 84%, transparent) 48%, color-mix(in srgb, var(--bg) 40%, transparent) 100%); }
+.panel[data-side="right"] .panel-veil { background: linear-gradient(to left,
+  color-mix(in srgb, var(--bg) 94%, transparent) 0%, color-mix(in srgb, var(--bg) 84%, transparent) 48%, color-mix(in srgb, var(--bg) 40%, transparent) 100%); }
+.panel:has(.panel-copy--list) .panel-veil { background: color-mix(in srgb, var(--bg) 82%, transparent); }
+@media (max-width: 780px) { .panel .panel-veil { background: color-mix(in srgb, var(--bg) 84%, transparent) !important; } }

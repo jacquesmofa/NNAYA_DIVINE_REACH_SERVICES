@@ -106,7 +106,7 @@ export default function GetSupport() {
             <p className="eyebrow" data-reveal>Common questions</p>
             <h2 className="h2 mt-3" data-reveal>Before you <em className="accent">write</em>.</h2>
             <p className="text-sm leading-relaxed text-foreground-200 mt-4 max-w-[40ch]" data-reveal>
-              Answers to these questions are being confirmed by our team. In the meantime, please ask us directly.
+              Quick answers to what people ask most. If yours is not here, ask us directly in the form.
             </p>
           </div>
           <div data-reveal>

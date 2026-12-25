@@ -64,10 +64,6 @@ export default function Contact() {
               form.
             </div>
 
-            <p className="mt-5 text-xs text-foreground-400 max-w-[46ch]" data-reveal>
-              Office address, telephone, email and hours are being confirmed. Once approved they will appear here and in the
-              site footer.
-            </p>
           </div>
 
           <div data-reveal>
@@ -98,8 +94,8 @@ export default function Contact() {
             <p className="eyebrow" data-reveal>Frequently asked</p>
             <h2 className="h2 mt-3" data-reveal>Good to <em className="accent">know</em>.</h2>
             <p className="text-sm leading-relaxed text-foreground-200 mt-4 max-w-[40ch]" data-reveal>
-              Answers are being confirmed. If your question is urgent, please send us a message and we will respond as soon
-              as we can.
+              Quick answers to what people ask most. If your question is not here, send us a message and we will respond as
+              soon as we can.
             </p>
           </div>
           <div data-reveal>

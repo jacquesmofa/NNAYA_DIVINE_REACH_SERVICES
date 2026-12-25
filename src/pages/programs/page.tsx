@@ -49,8 +49,8 @@ export default function Programs() {
           </div>
 
           <p className="mt-6 text-sm text-foreground-200 max-w-[62ch]">
-            Program-specific eligibility, fees and availability vary; contact us for current information. Detailed
-            descriptions, schedules and capacity are being confirmed and will be published as they are approved.
+            Program-specific eligibility, fees and availability vary. Contact us for current schedules and to find the
+            program that fits you or your family.
           </p>
 
           <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-8">
