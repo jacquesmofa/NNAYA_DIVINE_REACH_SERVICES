@@ -294,3 +294,5 @@ button {
 
 /* Real photo behind the opening: a soft dark glow keeps the headlines readable over bright spots */
 .stage .beat h1, .stage .beat h2, .stage .beat .sub { text-shadow: 0 1px 2px color-mix(in srgb, var(--bg) 70%, transparent), 0 2px 22px color-mix(in srgb, var(--bg) 75%, transparent); }
+/* Headlines always sit above the shading layers (the light veil comes after beat 01 in the page) */
+.stage .beat { z-index: 2; }
