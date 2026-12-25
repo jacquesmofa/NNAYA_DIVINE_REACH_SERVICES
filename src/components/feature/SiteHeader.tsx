@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { Link, useLocation } from 'react-router-dom';
 import { mainNav, involvedNav } from '@/mocks/site';
 import { CONTACT, ADDRESS_ONE_LINE } from '@/lib/contact';
@@ -86,8 +87,8 @@ export default function SiteHeader() {
         </button>
       </nav>
 
-      {open && (
-        <div className="m-menu lg:hidden fixed inset-0 z-[60] flex flex-col" role="dialog" aria-modal="true" aria-label="Menu">
+      {open && createPortal(
+        <div className="m-menu lg:hidden fixed inset-0 z-[70] text-background-50 flex flex-col" role="dialog" aria-modal="true" aria-label="Menu">
           <div className="flex items-center justify-between px-4 h-16 shrink-0">
             <Link to="/" onClick={() => setOpen(false)} className="flex items-center gap-3 cursor-pointer" aria-label="Nnaya Divine Reach Services home">
               <Mark />
@@ -148,7 +149,8 @@ export default function SiteHeader() {
             <Link to="/get-support" onClick={() => setOpen(false)} className="btn btn-ghost justify-center">Get Support</Link>
             <Link to="/donate" onClick={() => setOpen(false)} className="btn btn-gold justify-center">Donate <i className="ri-heart-3-line" /></Link>
           </div>
-        </div>
+        </div>,
+        document.body,
       )}
     </header>
   );
