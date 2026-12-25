@@ -44,3 +44,10 @@ Brampton not-for-profit supporting youth, seniors, families and newcomers with f
 
 ## Gallery videos (18 Nov 2026)
 - An album in `src/content/gallery.json` can have `videos: [{ src, title, title_fr? }]`: short clips stored on Cloudinary (the .mp4 address). They play above the photos with a cover picture taken from the clip and load only when pressed. Photos can carry `alt` and `alt_fr`. `SiteGallery.tsx` is shared with Crowned Women: keep both copies identical.
+
+## Multi-page redesign: live 25 Dec 2026
+- Layout ported from Jacques' Readdy reference ("NDRS Brampton Community Service 2 best"), recoloured to NNAYA's palette (OKLCH role scales in `src/index.css`, `tailwind.config.ts`).
+- Pages: Home, About, Programs, Igbo Roots, Gallery, Get Support, Contact, Volunteer, Partner, Donate, Privacy, Accessibility (`src/router/config.tsx`, SEO in `src/content/seo.json`). Impact and News removed until real content exists (PLACEHOLDERS.md).
+- Photos: `PH` in `src/mocks/site.ts` (NDRS's own Dec 2026 photos + Pexels stock); local `/media` paths go through `withBase` (`src/lib/base.ts`).
+- Phone menu is rendered into `document.body` (portal): the header's backdrop-filter would otherwise trap a fixed overlay inside the 64px bar.
+- Preview: branch `multi-page` → GitHub Pages (`preview-pages.yml`, noindex). Live: push to `main` → FTP to HostGator.
