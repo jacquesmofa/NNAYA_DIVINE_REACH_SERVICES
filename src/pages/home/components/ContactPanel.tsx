@@ -57,8 +57,8 @@ export default function ContactPanel() {
 
   return (
     <section className="panel" data-side="full" id="contact">
-      <img className="panel-bg" data-parallax="0.32" alt="A quiet golden field at sunset under a wide sky"
-        src="https://images.pexels.com/photos/32224247/pexels-photo-32224247.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2400&h=1350" />
+      <img className="panel-bg" data-parallax="0.32" alt="Three people smiling together at the office" width={2048} height={1536} loading="lazy" decoding="async"
+        src="/media/ndrs/2026-12-office-01.webp" />
       <div className="panel-veil" />
       <div className="panel-copy w-full !max-w-[1100px] flex lg:!flex-row gap-10 lg:items-start" data-parallax="-0.08">
         <div className="flex flex-col gap-4 lg:w-[42%]">

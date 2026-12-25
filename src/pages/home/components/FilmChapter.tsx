@@ -1,6 +1,6 @@
 // No film yet: the opening shows a still photo (an empty address keeps the video off). Add an .mp4 address here when NDRS has its own footage.
 const VIDEO = '';
-const COVER = 'https://images.pexels.com/photos/6190863/pexels-photo-6190863.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1920&h=1080';
+const COVER = '/media/ndrs/2026-12-hampers-02.webp';
 
 const html = (s: string) => ({ __html: s });
 
@@ -8,8 +8,9 @@ export default function FilmChapter() {
   return (
     <section className="chapter" data-video={VIDEO} data-label="NDRS film" style={{ ['--beat-count' as string]: 5 }}>
       <div className="stage">
-        <img className="plate" src={COVER} width={1920} height={1080} fetchPriority="high" decoding="async"
-          alt="A family in African print clothing celebrating their heritage together at home" />
+        <img className="plate" src={`${__BASE_PATH__.replace(/\/$/, '')}${COVER}`} width={1536} height={2048} fetchPriority="high" decoding="async"
+          style={{ objectPosition: '50% 6%' }}
+          alt="An NDRS volunteer packs food into hamper crates at the warehouse" />
         <div className="veil" aria-hidden="true" />
         <div className="beat" data-from="0" data-to=".2857" data-pos="bottom" data-depth="soft" data-tone="light" data-motion="track" id="overview">
           <p className="stamp">01 · Nnaya Divine Reach Services · Brampton</p>

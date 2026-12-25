@@ -17,3 +17,9 @@
 ## Programs and photos (3 Dec 2026)
 - Programs named in NDRS's own style (Igbo words: nri = food, ndu = life, nne = mother, obi = heart, aka = hand, nnabata = welcome; please have an Igbo speaker confirm): Nri Community Table, Ndu Youth Rising, Nne Circle, Senior Breeze (kept), Obi Wellness, Nnabata Welcome, Aka Skills Lab, Igbo Roots & Generations (kept).
 - African-setting pictures replaced with free Pexels photos in North American settings: the opening film (an AI clip of dancers on a red-earth field) is now a still photo of a family in African print at home; the Igbo Roots photo (elders on a street lined with palm trees) is now a father and daughter drumming at home; the contact panel's red-earth landscape is now an Ontario field at sunset. Add NDRS's own footage in `FilmChapter.tsx` (VIDEO) when available.
+
+## NDRS's own photos added (25 Dec 2026)
+- 15 real photos from 21 Dec 2026 (WhatsApp, supplied by Jacques; consent for faces confirmed by Jacques) in `public/media/ndrs/`, plus the 15-second packing video.
+- Now real: the opening picture (volunteer packing hampers), "Every connection matters" (hamper crates of canned food), the contact panel (three people smiling at the office), and two new gallery albums: "December Food Hampers" (8 photos + video) and "Together at the Office" (7 photos).
+- [ ] Confirm what the office occasion was (client visit, orientation, partner meeting...) so the album title and description can say so; it is written neutrally for now.
+- Still stock (no matching real photo yet): "Every generation, one welcome" and "Igbo Roots & Generations" panels.

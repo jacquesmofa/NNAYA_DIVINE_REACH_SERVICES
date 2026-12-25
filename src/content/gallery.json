@@ -1,6 +1,88 @@
 {
   "albums": [
     {
+      "slug": "december-food-hampers",
+      "title": "December Food Hampers",
+      "description": "Volunteers packing frozen chicken, canned food and groceries into hampers for families, December 2026.",
+      "alt": "NDRS volunteers packing December food hampers",
+      "videos": [
+        {
+          "src": "/media/ndrs/2026-12-hampers-video.mp4",
+          "title": "Packing the December hampers"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/media/ndrs/2026-12-hampers-01.webp",
+          "alt": "A volunteer lifts a crate of frozen chicken for the food hampers"
+        },
+        {
+          "src": "/media/ndrs/2026-12-hampers-02.webp",
+          "alt": "A volunteer packs boxes of food into hamper crates in the warehouse"
+        },
+        {
+          "src": "/media/ndrs/2026-12-hampers-03.webp",
+          "alt": "A volunteer in a cap checks a crate packed with frozen chicken"
+        },
+        {
+          "src": "/media/ndrs/2026-12-hampers-04.webp",
+          "alt": "A volunteer adds a box of crackers to a hamper crate"
+        },
+        {
+          "src": "/media/ndrs/2026-12-hampers-05.webp",
+          "alt": "Hamper crates filled with canned food, pasta and snacks"
+        },
+        {
+          "src": "/media/ndrs/2026-12-hampers-06.webp",
+          "alt": "A volunteer carries a full crate of frozen chicken past the freezers"
+        },
+        {
+          "src": "/media/ndrs/2026-12-hampers-07.webp",
+          "alt": "Volunteers working along rows of hamper crates"
+        },
+        {
+          "src": "/media/ndrs/2026-12-hampers-08.webp",
+          "alt": "Crates of canned goods and groceries ready for families"
+        }
+      ]
+    },
+    {
+      "slug": "together-at-the-office",
+      "title": "Together at the Office",
+      "description": "Time together around the table at the office, December 2026.",
+      "alt": "NDRS team and community members at the office",
+      "photos": [
+        {
+          "src": "/media/ndrs/2026-12-office-01.webp",
+          "alt": "Three people smiling together in the office"
+        },
+        {
+          "src": "/media/ndrs/2026-12-office-02.webp",
+          "alt": "Two women and a man standing together by the office table"
+        },
+        {
+          "src": "/media/ndrs/2026-12-office-03.webp",
+          "alt": "Sharing a laugh around the office table"
+        },
+        {
+          "src": "/media/ndrs/2026-12-office-04.webp",
+          "alt": "A fist bump across the table"
+        },
+        {
+          "src": "/media/ndrs/2026-12-office-05.webp",
+          "alt": "Smiles around the office table"
+        },
+        {
+          "src": "/media/ndrs/2026-12-office-06.webp",
+          "alt": "Peace signs and smiles at the office"
+        },
+        {
+          "src": "/media/ndrs/2026-12-office-07.webp",
+          "alt": "A smiling woman at the office table with two others"
+        }
+      ]
+    },
+    {
       "slug": "food-hamper-packing",
       "title": "Food Hamper Packing",
       "description": "Volunteers packing food hampers with fresh produce, juice, cereal and baked goods for families in our community.",

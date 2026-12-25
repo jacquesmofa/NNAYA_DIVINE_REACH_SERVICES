@@ -71,8 +71,8 @@ export default function Panels() {
 
       {/* 06 — Get involved */}
       <section className="panel" data-side="right" id="involved">
-        <img className="panel-bg" data-parallax="0.32" alt="A multigenerational family walking together down a sunlit road" width={2400} height={1350} loading="lazy" decoding="async"
-          src="https://images.pexels.com/photos/8914051/pexels-photo-8914051.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=2400&h=1350" />
+        <img className="panel-bg" data-parallax="0.32" alt="Hamper crates full of canned food and groceries packed by NDRS volunteers" width={1536} height={2048} loading="lazy" decoding="async"
+          src="/media/ndrs/2026-12-hampers-05.webp" />
         <div className="panel-veil" />
         <div className="panel-copy" data-parallax="-0.08">
           <p className="stamp" data-reveal>06 — Get involved</p>

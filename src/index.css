@@ -56,7 +56,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .stage .veil:not(.veil-light)::after { content: ""; position: absolute; inset: 0; opacity: 0; transition: opacity .4s ease; pointer-events: none; }
 .stage:has(.beat.is-on[data-pos="left"]) .veil:not(.veil-light)::after { opacity: 1; background: linear-gradient(to right,
   color-mix(in srgb, var(--bg) 62%, transparent) 0%, color-mix(in srgb, var(--bg) 36%, transparent) 30%, transparent 62%); }
-.stage .veil-light { opacity: 0; transition: opacity .4s ease; background: color-mix(in srgb, var(--bg) 42%, transparent); }
+.stage .veil-light { opacity: 0; transition: opacity .4s ease; background: color-mix(in srgb, var(--bg) 72%, transparent); }
 .stage:has(.beat.is-on[data-tone="light"]) .veil-light { opacity: 1; }
 
 .beat { position: absolute; inset: 0; padding: clamp(20px,4vw,56px) clamp(24px,8vw,160px);
@@ -291,3 +291,6 @@ button {
 .food-list li { position: relative; padding-left: 22px; line-height: 1.55; color: color-mix(in srgb, var(--text) 88%, transparent); }
 .food-list li::before { content: ""; position: absolute; left: 0; top: .55em; width: 10px; height: 10px; background: var(--accent); transform: rotate(45deg); }
 .food-list--check li::before { background: var(--accent2); border-radius: 50%; transform: none; }
+
+/* Real photo behind the opening: a soft dark glow keeps the headlines readable over bright spots */
+.stage .beat h1, .stage .beat h2, .stage .beat .sub { text-shadow: 0 1px 2px color-mix(in srgb, var(--bg) 70%, transparent), 0 2px 22px color-mix(in srgb, var(--bg) 75%, transparent); }

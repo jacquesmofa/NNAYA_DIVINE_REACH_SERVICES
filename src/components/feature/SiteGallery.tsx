@@ -24,11 +24,13 @@ export type GalleryTheme = {
 
 const albums = (gallery as { albums: Album[] }).albums;
 
-/** Ask Cloudinary for the right size; other picture links are used as they are. */
+/** Ask Cloudinary for the right size; local photos (/media/x.webp) have a small copy (x-sm.webp) for tiles; other links are used as they are. */
 export const sized = (url: string, w: number) =>
   url.includes('res.cloudinary.com') && url.includes('/upload/') && !/\/upload\/[a-z]_/.test(url)
     ? url.replace('/upload/', `/upload/c_limit,w_${w},q_auto,f_auto/`)
-    : url;
+    : url.startsWith('/media/') && url.endsWith('.webp') && w <= 800
+      ? url.replace(/\.webp$/, '-sm.webp')
+      : url;
 
 /** Cloudinary video: light, browser-friendly file and a cover picture taken from the clip. */
 const clipSrc = (url: string) => url.replace('/video/upload/', '/video/upload/q_auto,vc_auto/');
