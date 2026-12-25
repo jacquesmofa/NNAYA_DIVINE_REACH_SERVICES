@@ -10,13 +10,68 @@
   "pages": [
     {
       "path": "/",
-      "title": "Nnaya Divine Reach Services | Brampton Community Support",
-      "description": "A Brampton not-for-profit supporting youth, seniors, families and newcomers with food, skills, wellness and Igbo cultural programs. Explore how we can help."
+      "title": "Nnaya Divine Reach Services | Brampton Community Programs",
+      "description": "A Brampton not-for-profit supporting youth, seniors, families and newcomers through food assistance, skills, wellness and Igbo cultural heritage programs."
+    },
+    {
+      "path": "/about",
+      "title": "About Nnaya Divine Reach Services | Brampton",
+      "description": "Learn who Nnaya Divine Reach Services is, the mission, vision and values behind our Brampton programs, and the generations and communities we serve."
+    },
+    {
+      "path": "/programs",
+      "title": "Our Programs | Nnaya Divine Reach Services",
+      "description": "Explore NDRS programs in Brampton: food support and hot lunches, youth camps, mental wellness, employment skills, senior engagement and newcomer support."
+    },
+    {
+      "path": "/igbo-roots",
+      "title": "Igbo Roots & Generations | Nnaya Divine Reach",
+      "description": "A proposed intergenerational Igbo cultural heritage initiative in Brampton: storytelling, language, music, food, mentorship and community celebration."
+    },
+    {
+      "path": "/gallery",
+      "title": "Gallery | Nnaya Divine Reach Services",
+      "description": "Photos and videos from NDRS food drives, hamper packing days and community time together in Brampton. See the people and moments behind our work."
+    },
+    {
+      "path": "/get-support",
+      "title": "Get Support in Brampton | Nnaya Divine Reach",
+      "description": "Looking for a program, community connection or practical assistance in Brampton? Tell NDRS what support you need and our team will explain next steps."
+    },
+    {
+      "path": "/volunteer",
+      "title": "Volunteer With NDRS | Nnaya Divine Reach Services",
+      "description": "Volunteer with Nnaya Divine Reach Services in Brampton. Support food drives, hot lunches, recreation, senior engagement, cultural events and mentoring."
+    },
+    {
+      "path": "/partner",
+      "title": "Partner With NDRS | Nnaya Divine Reach Services",
+      "description": "Partner with Nnaya Divine Reach Services in Brampton: program sponsorship, in-kind donations, employer engagement, training delivery, events and referrals."
+    },
+    {
+      "path": "/donate",
+      "title": "Donate | Nnaya Divine Reach Services",
+      "description": "Support NDRS community meals, youth activities, senior engagement, employment readiness, newcomer support and Igbo cultural heritage programs in Brampton."
+    },
+    {
+      "path": "/contact",
+      "title": "Contact NDRS | Nnaya Divine Reach Services",
+      "description": "Contact Nnaya Divine Reach Services in Brampton about support, volunteering or partnership. Send a message and our team will be in touch."
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy | Nnaya Divine Reach Services",
+      "description": "How Nnaya Divine Reach Services handles the information you share through our website forms, and how to contact us with a privacy question."
+    },
+    {
+      "path": "/accessibility",
+      "title": "Accessibility | Nnaya Divine Reach Services",
+      "description": "How Nnaya Divine Reach Services approaches accessibility on this website, and how to tell us if something is difficult to use."
     },
     {
       "path": "/404",
       "title": "Page Not Found | Nnaya Divine Reach Services",
-      "description": "This page could not be found. Return to the Nnaya Divine Reach Services home page to explore our community programs, support services and ways to get involved.",
+      "description": "The page you were looking for could not be found. Return to Nnaya Divine Reach Services or browse our programs and support pages.",
       "noindex": true
     }
   ]

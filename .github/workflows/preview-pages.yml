@@ -1,0 +1,50 @@
+name: Preview on GitHub Pages (redesign)
+
+# Private review copy of the multi-page redesign: https://jacquesmofa.github.io/NNAYA_DIVINE_REACH_SERVICES/
+# Built from the "multi-page" branch only; hidden from search engines. The live site (deploy.yml, main) is untouched.
+on:
+  push:
+    branches: [multi-page]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Build the preview
+        env:
+          BASE_PATH: /NNAYA_DIVINE_REACH_SERVICES/
+        run: |
+          npm run build
+          printf 'User-agent: *\nDisallow: /\n' > out/robots.txt
+          find out -name '*.html' -exec sed -i 's#<head>#<head><meta name="robots" content="noindex, nofollow">#' {} +
+          cp out/index.html out/404.html
+          rm -f out/.htaccess
+          touch out/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

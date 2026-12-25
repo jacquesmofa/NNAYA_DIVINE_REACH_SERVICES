@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import gallery from '../../content/gallery.json';
+import { withBase } from '@/lib/base';
 
 /*
  * Photo gallery: albums come from src/content/gallery.json.
@@ -29,12 +30,12 @@ export const sized = (url: string, w: number) =>
   url.includes('res.cloudinary.com') && url.includes('/upload/') && !/\/upload\/[a-z]_/.test(url)
     ? url.replace('/upload/', `/upload/c_limit,w_${w},q_auto,f_auto/`)
     : url.startsWith('/media/') && url.endsWith('.webp') && w <= 800
-      ? url.replace(/\.webp$/, '-sm.webp')
-      : url;
+      ? withBase(url.replace(/\.webp$/, '-sm.webp'))
+      : withBase(url);
 
 /** Cloudinary video: light, browser-friendly file and a cover picture taken from the clip. */
-const clipSrc = (url: string) => url.replace('/video/upload/', '/video/upload/q_auto,vc_auto/');
-const clipPoster = (url: string) => url.replace('/video/upload/', '/video/upload/so_2,w_640,c_limit,q_auto,f_jpg/').replace(/\.(mp4|mov|webm)$/i, '.jpg');
+const clipSrc = (url: string) => withBase(url.replace('/video/upload/', '/video/upload/q_auto,vc_auto/'));
+const clipPoster = (url: string) => withBase(url.replace('/video/upload/', '/video/upload/so_2,w_640,c_limit,q_auto,f_jpg/').replace(/\.(mp4|mov|webm)$/i, '.jpg'));
 
 export const galleryAlbums = albums;
 
