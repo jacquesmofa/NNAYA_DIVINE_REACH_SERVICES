@@ -141,7 +141,6 @@ export default function SiteGallery({ theme, note, lang = 'en' }: { theme: Galle
                   preload="none"
                   aria-label={label}
                 />
-                <figcaption className="mt-2 text-sm" style={{ color: theme.muted }}>{label}</figcaption>
               </figure>
             );
           })}
