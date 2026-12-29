@@ -1,14 +1,15 @@
 import { Link } from 'react-router-dom';
 // NDRS Food Security: the home-page case for donors and partners (real photos from the NDRS food drive).
-const C = 'https://res.cloudinary.com/hxhakwbe/image/upload/';
-const img = (path: string, w: number, h: number) => `${C}f_auto,q_auto,c_fill,g_auto,w_${w},h_${h}/${path}`;
+import { sized } from './SiteGallery';
+
+const img = (path: string, w: number) => sized(path, w);
 
 const PHOTOS = {
-  lead: 'v1794348730/WhatsApp_Image_2026-11-08_at_19.01.58_1_nagkc4.jpg',
-  a: 'v1794348731/WhatsApp_Image_2026-11-08_at_19.01.58_nfmudk.jpg',
-  b: 'v1794348731/WhatsApp_Image_2026-11-08_at_19.01.58_3_pcgfoy.jpg',
-  c: 'v1794348731/WhatsApp_Image_2026-11-08_at_19.01.58_2_omap8j.jpg',
-  d: 'v1794348730/WhatsApp_Image_2026-11-08_at_19.01.57_nxzlbi.jpg',
+  lead: '/media/photos/whatsapp-image-2026-11-08-at-19-01-58-1-nagkc4.webp',
+  a: '/media/photos/whatsapp-image-2026-11-08-at-19-01-58-nfmudk.webp',
+  b: '/media/photos/whatsapp-image-2026-11-08-at-19-01-58-3-pcgfoy.webp',
+  c: '/media/photos/whatsapp-image-2026-11-08-at-19-01-58-2-omap8j.webp',
+  d: '/media/photos/whatsapp-image-2026-11-08-at-19-01-57-nxzlbi.webp',
 };
 
 const steps = [
@@ -43,11 +44,11 @@ export default function FoodSecurity() {
         </header>
 
         <div className="food-gallery" data-reveal>
-          <img className="g-lead" src={img(PHOTOS.lead, 1200, 900)} width={1200} height={900} loading="lazy" decoding="async" alt="Crates of fresh produce ready for the NDRS food drive" />
-          <img src={img(PHOTOS.a, 600, 600)} width={600} height={600} loading="lazy" decoding="async" alt="Fresh tomatoes and vegetables for families" />
-          <img src={img(PHOTOS.b, 600, 600)} width={600} height={600} loading="lazy" decoding="async" alt="Green beans and peppers sorted into crates" />
-          <img src={img(PHOTOS.c, 600, 600)} width={600} height={600} loading="lazy" decoding="async" alt="Produce prepared for distribution" />
-          <img src={img(PHOTOS.d, 600, 600)} width={600} height={600} loading="lazy" decoding="async" alt="Food drive supplies ready to share" />
+          <img className="g-lead" src={img(PHOTOS.lead, 1200)} width={1200} height={900} loading="lazy" decoding="async" alt="Crates of fresh produce ready for the NDRS food drive" />
+          <img src={img(PHOTOS.a, 600)} width={600} height={600} loading="lazy" decoding="async" alt="Fresh tomatoes and vegetables for families" />
+          <img src={img(PHOTOS.b, 600)} width={600} height={600} loading="lazy" decoding="async" alt="Green beans and peppers sorted into crates" />
+          <img src={img(PHOTOS.c, 600)} width={600} height={600} loading="lazy" decoding="async" alt="Produce prepared for distribution" />
+          <img src={img(PHOTOS.d, 600)} width={600} height={600} loading="lazy" decoding="async" alt="Food drive supplies ready to share" />
         </div>
 
         <div className="food-cols">

@@ -10,7 +10,7 @@ export default function About() {
     description:
       'Learn who Nnaya Divine Reach Services is, the mission, vision and values behind our Brampton programs, and the generations and communities we serve.',
     path: '/about',
-    image: 'https://res.cloudinary.com/hxhakwbe/image/upload/c_fill,w_1200,h_630,f_jpg,q_auto/v1793799588/WhatsApp_Image_2026-11-04_at_00.28.52_yyo1sr.jpg',
+    image: '/media/share/whatsapp-image-2026-11-04-at-00-28-52-yyo1sr-1200x630.jpg',
     jsonLd: breadcrumbLd([
       { name: 'Home', path: '/' },
       { name: 'About Us', path: '/about' },
