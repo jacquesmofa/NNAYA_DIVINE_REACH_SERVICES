@@ -1,0 +1,365 @@
+{
+ "/media/photos/.webp": {
+  "ok": false,
+  "url": "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1800,q_90/",
+  "error": "400 application/octet-stream public_id (/) is invalid"
+ },
+ "/media/video/whatsapp-video-2026-11-17-at-23-02-02.mp4": {
+  "ok": true,
+  "from": 5270804,
+  "bytes": 4931986
+ },
+ "/media/video/whatsapp-video-2026-11-17-at-22-05-38.mp4": {
+  "ok": true,
+  "from": 9029458,
+  "bytes": 5389461
+ },
+ "/media/video/whatsapp-video-2026-11-17-at-22-08-00.mp4": {
+  "ok": true,
+  "from": 5143142,
+  "bytes": 6402948
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-04-09-3.webp": {
+  "ok": true,
+  "w": 739,
+  "h": 1600,
+  "sw": 462,
+  "from": 119631,
+  "bytes": 65258
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-04-09.webp": {
+  "ok": true,
+  "w": 739,
+  "h": 1600,
+  "sw": 462,
+  "from": 156649,
+  "bytes": 95482
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-09-39-1.webp": {
+  "ok": true,
+  "w": 1200,
+  "h": 1600,
+  "sw": 750,
+  "from": 486438,
+  "bytes": 331250
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-09-39.webp": {
+  "ok": true,
+  "w": 1200,
+  "h": 1600,
+  "sw": 750,
+  "from": 510067,
+  "bytes": 344230
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-09-39-4.webp": {
+  "ok": true,
+  "w": 1200,
+  "h": 1600,
+  "sw": 750,
+  "from": 509424,
+  "bytes": 340702
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-09-40.webp": {
+  "ok": true,
+  "w": 1200,
+  "h": 1600,
+  "sw": 750,
+  "from": 472122,
+  "bytes": 310594
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-09-39-2.webp": {
+  "ok": true,
+  "w": 1200,
+  "h": 1600,
+  "sw": 750,
+  "from": 484102,
+  "bytes": 312760
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-09-39-3.webp": {
+  "ok": true,
+  "w": 1200,
+  "h": 1600,
+  "sw": 750,
+  "from": 505939,
+  "bytes": 336492
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-09-40-2.webp": {
+  "ok": true,
+  "w": 1200,
+  "h": 1600,
+  "sw": 750,
+  "from": 482240,
+  "bytes": 322686
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-09-40-4.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1200,
+  "sw": 800,
+  "from": 610547,
+  "bytes": 303944
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-09-40-6.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1200,
+  "sw": 800,
+  "from": 546210,
+  "bytes": 262864
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-09-40-1.webp": {
+  "ok": true,
+  "w": 1200,
+  "h": 1600,
+  "sw": 750,
+  "from": 497884,
+  "bytes": 327534
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-09-40-5.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1200,
+  "sw": 800,
+  "from": 507905,
+  "bytes": 229542
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-23-27-12.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 874,
+  "sw": 800,
+  "from": 230237,
+  "bytes": 198460
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-19-01-58-3-pcgfoy.webp": {
+  "ok": true,
+  "w": 961,
+  "h": 666,
+  "sw": 800,
+  "from": 107160,
+  "bytes": 136344
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-19-01-58-nfmudk.webp": {
+  "ok": true,
+  "w": 931,
+  "h": 1600,
+  "sw": 582,
+  "from": 273949,
+  "bytes": 305094
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-19-01-58-2-omap8j.webp": {
+  "ok": true,
+  "w": 1439,
+  "h": 553,
+  "sw": 800,
+  "from": 172919,
+  "bytes": 189392
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-19-01-58-1-nagkc4.webp": {
+  "ok": true,
+  "w": 1094,
+  "h": 1600,
+  "sw": 684,
+  "from": 290752,
+  "bytes": 309920
+ },
+ "/media/photos/whatsapp-image-2026-11-04-at-00-28-52-8-f3qhop.webp": {
+  "ok": true,
+  "w": 480,
+  "h": 480,
+  "sw": 480,
+  "from": 45576,
+  "bytes": 67602
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-19-01-57-nxzlbi.webp": {
+  "ok": true,
+  "w": 941,
+  "h": 1600,
+  "sw": 588,
+  "from": 271362,
+  "bytes": 299602
+ },
+ "/media/photos/whatsapp-image-2026-11-04-at-00-28-52-7-amirwq.webp": {
+  "ok": true,
+  "w": 720,
+  "h": 619,
+  "sw": 720,
+  "from": 78650,
+  "bytes": 113018
+ },
+ "/media/photos/whatsapp-image-2026-11-04-at-00-28-52-yyo1sr.webp": {
+  "ok": true,
+  "w": 1184,
+  "h": 860,
+  "sw": 800,
+  "from": 238660,
+  "bytes": 308870
+ },
+ "/media/photos/whatsapp-image-2026-11-04-at-00-28-52-6-k6r130.webp": {
+  "ok": true,
+  "w": 976,
+  "h": 549,
+  "sw": 800,
+  "from": 103198,
+  "bytes": 136078
+ },
+ "/media/photos/stock-6190863.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1068,
+  "sw": 800,
+  "from": 379072,
+  "bytes": 254094
+ },
+ "/media/photos/whatsapp-image-2026-11-04-at-00-28-52-4-qgqy4c.webp": {
+  "ok": true,
+  "w": 1024,
+  "h": 958,
+  "sw": 800,
+  "from": 120189,
+  "bytes": 120806
+ },
+ "/media/photos/whatsapp-image-2026-11-04-at-00-28-52-3-v4isw2.webp": {
+  "ok": true,
+  "w": 500,
+  "h": 400,
+  "sw": 500,
+  "from": 58995,
+  "bytes": 103300
+ },
+ "/media/photos/whatsapp-image-2026-11-04-at-00-28-52-2-exsl1u.webp": {
+  "ok": true,
+  "w": 1290,
+  "h": 860,
+  "sw": 800,
+  "from": 142869,
+  "bytes": 135890
+ },
+ "/media/photos/stock-32224247.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 239013,
+  "bytes": 134712
+ },
+ "/media/photos/stock-6190864.webp": {
+  "ok": true,
+  "w": 1068,
+  "h": 1600,
+  "sw": 667,
+  "from": 630894,
+  "bytes": 188658
+ },
+ "/media/photos/stock-8914051.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1068,
+  "sw": 800,
+  "from": 542201,
+  "bytes": 429270
+ },
+ "/media/photos/stock-6190862.webp": {
+  "ok": true,
+  "w": 1068,
+  "h": 1600,
+  "sw": 667,
+  "from": 777564,
+  "bytes": 282304
+ },
+ "/media/photos/stock-4262183.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1068,
+  "sw": 800,
+  "from": 235686,
+  "bytes": 127836
+ },
+ "/media/photos/stock-27254257.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 295262,
+  "bytes": 115936
+ },
+ "/media/photos/stock-6189934.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1068,
+  "sw": 800,
+  "from": 344996,
+  "bytes": 221586
+ },
+ "/media/photos/stock-6190865.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1068,
+  "sw": 800,
+  "from": 363065,
+  "bytes": 233534
+ },
+ "/media/photos/stock-7579112.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 184537,
+  "bytes": 84292
+ },
+ "/media/photos/stock-6189928.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1068,
+  "sw": 800,
+  "from": 391888,
+  "bytes": 267080
+ },
+ "/media/photos/stock-6193567.webp": {
+  "ok": true,
+  "w": 1068,
+  "h": 1600,
+  "sw": 667,
+  "from": 730293,
+  "bytes": 237512
+ },
+ "/media/photos/stock-7414271.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 151126,
+  "bytes": 63702
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-19-01-58-1-nagkc4-1600x1000.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1000,
+  "sw": 800,
+  "from": 407246,
+  "bytes": 190972
+ },
+ "/media/photos/whatsapp-image-2026-11-17-at-22-09-39-1600x1000.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1000,
+  "sw": 800,
+  "from": 421610,
+  "bytes": 205334
+ },
+ "/media/share/whatsapp-image-2026-11-04-at-00-28-52-yyo1sr-1200x630.jpg": {
+  "ok": true,
+  "w": 1200,
+  "h": 630,
+  "from": 162266,
+  "bytes": 168145
+ },
+ "/media/photos/whatsapp-image-2026-11-08-at-19-01-58-2-omap8j-2400x1350.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 900,
+  "sw": 800,
+  "from": 668270,
+  "bytes": 192558
+ }
+}
